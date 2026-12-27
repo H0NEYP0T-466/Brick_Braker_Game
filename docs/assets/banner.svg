@@ -1,15 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d">
-<title id="t">Brick Breaker Game</title><desc id="d">Retro console arcade scene with brick rows, a bouncing ball trajectory, a paddle, and the game's level, life and score labels.</desc>
-<defs><pattern id="scan" width="4" height="5" patternUnits="userSpaceOnUse"><path d="M0 4H4" stroke="#020715" opacity=".34"/></pattern></defs>
-<rect width="1200" height="320" fill="#080c19"/><rect x="26" y="18" width="1148" height="284" rx="6" fill="#11172c" stroke="#52718f" stroke-width="3"/>
-<g fill="#e26772"><rect x="55" y="37" width="142" height="30"/><rect x="207" y="37" width="142" height="30"/><rect x="359" y="37" width="142" height="30"/><rect x="511" y="37" width="142" height="30"/><rect x="663" y="37" width="142" height="30"/><rect x="815" y="37" width="142" height="30"/><rect x="967" y="37" width="175" height="30"/></g>
-<g fill="#edb45e"><rect x="55" y="77" width="142" height="27"/><rect x="207" y="77" width="142" height="27"/><rect x="359" y="77" width="142" height="27"/><rect x="663" y="77" width="142" height="27"/><rect x="815" y="77" width="142" height="27"/><rect x="967" y="77" width="175" height="27"/></g>
-<g fill="#66d3c4"><rect x="55" y="114" width="142" height="22"/><rect x="207" y="114" width="142" height="22"/><rect x="967" y="114" width="175" height="22"/></g>
-<path d="M590 279L856 151 552 98" stroke="#faf2ae" stroke-width="4" fill="none" stroke-dasharray="8 9" opacity=".75"/><circle cx="856" cy="151" r="13" fill="#fff4a5"/><g fill="#edb45e"><rect x="550" y="69" width="12" height="12" transform="rotate(16 556 75)"/><rect x="570" y="94" width="10" height="10"/><rect x="529" y="97" width="13" height="13" transform="rotate(26 535 103)"/></g>
-<rect x="388" y="159" width="425" height="74" rx="2" fill="#11172c" fill-opacity=".96"/>
-<text x="600" y="185" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="63" letter-spacing="-2" fill="#f7f7db" stroke="#11172c" stroke-width="1">BRICK BREAKER</text>
-<text x="600" y="219" text-anchor="middle" font-family="monospace" font-size="22" fill="#66d3c4">C++ CONSOLE ARCADE</text>
-<g fill="#e26772"><rect x="508" y="273" width="184" height="14"/><rect x="514" y="269" width="172" height="5" fill="#ffba9b"/></g>
-<g font-family="monospace" font-size="17" fill="#b5d9e4"><text x="48" y="285">LEVEL</text><text x="147" y="285">LIFE</text><text x="1070" y="285">SCORE</text></g>
-<rect width="1200" height="320" fill="url(#scan)" opacity=".35"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Brick Breaker</title><desc id="desc">A glowing arcade ball bursts through a wall of dimensional bricks, with warm fragments and a paddle below.</desc>
+<defs>
+<radialGradient id="bg" cx=".4" cy=".51" r=".74"><stop stop-color="#351f44"/><stop offset="1" stop-color="#0d0c23"/></radialGradient>
+<radialGradient id="ball" cx=".32" cy=".25" r=".75"><stop stop-color="#fff"/><stop offset=".38" stop-color="#fff9bd"/><stop offset=".72" stop-color="#ffba58"/><stop offset="1" stop-color="#ff713e"/></radialGradient>
+<radialGradient id="light"><stop stop-color="#ffe399" stop-opacity=".65"/><stop offset="1" stop-color="#f9ab52" stop-opacity="0"/></radialGradient>
+<linearGradient id="brick" x2="0" y2="1"><stop stop-color="#ffb17c"/><stop offset=".18" stop-color="#fb8869"/><stop offset="1" stop-color="#c44e67"/></linearGradient>
+<linearGradient id="cyan" x2="0" y2="1"><stop stop-color="#d3fffe"/><stop offset=".25" stop-color="#70e8e9"/><stop offset="1" stop-color="#327d9c"/></linearGradient>
+</defs>
+<rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+<g transform="translate(36 9) rotate(-13 250 130)">
+<g fill="#291936" stroke="#5f3455" stroke-width="2"><rect x="0" y="0" width="133" height="49" rx="5"/><rect x="143" y="0" width="133" height="49" rx="5"/><rect x="286" y="0" width="133" height="49" rx="5"/><rect x="39" y="61" width="133" height="49" rx="5"/><rect x="325" y="61" width="133" height="49" rx="5"/><rect x="0" y="122" width="133" height="49" rx="5"/><rect x="143" y="122" width="133" height="49" rx="5"/></g>
+<g fill="url(#brick)" stroke="#ffb18a" stroke-width="1.5"><rect x="0" y="-7" width="133" height="44" rx="5"/><rect x="143" y="-7" width="133" height="44" rx="5"/><rect x="286" y="-7" width="133" height="44" rx="5"/><rect x="39" y="54" width="133" height="44" rx="5"/><rect x="325" y="54" width="133" height="44" rx="5"/><rect x="0" y="115" width="133" height="44" rx="5"/><rect x="143" y="115" width="133" height="44" rx="5"/></g>
+<g stroke="#ffd1a2" stroke-width="2" opacity=".7"><path d="M8 2H125M151 2H268M294 2H411M47 63H164M333 63H450M8 124H125M151 124H268"/></g>
+<g transform="translate(245 77)"><circle r="100" fill="url(#light)"/><g fill="#ff966b" stroke="#ffcf98"><path d="M-53-40l36-15 14 22-35 17Z"/><path d="M-42 33l20-17 13 15-21 21Z"/><path d="M16-50l23 13-9 31-25-12Z"/><path d="M55-1l31 14-9 22-34-16Z"/><path d="M-13-75l16-20 13 12-13 19Z"/></g><g fill="#fce7bb"><path d="M-67 3l7-15 10 13-10 8ZM35 54l-12 5 0-12 10-5ZM58-43l11-7 3 10-9 6ZM-27 68l8-5 3 11-10 4Z"/></g><circle r="31" fill="url(#ball)"/><ellipse cx="-9" cy="-12" rx="10" ry="6" fill="#fff" opacity=".82"/></g>
+</g>
+<path d="M210 290Q376 275 360 158" stroke="#ffae6b" stroke-width="15" fill="none" opacity=".12" stroke-linecap="round"/><path d="M210 290Q376 275 360 158" stroke="#fff2ad" stroke-width="3" stroke-dasharray="6 10" fill="none"/>
+<rect x="145" y="278" width="142" height="21" rx="8" fill="#244d6c"/><rect x="145" y="267" width="142" height="19" rx="8" fill="url(#cyan)"/>
+<g transform="translate(612 0)"><text y="145" font-family="Arial,sans-serif" font-weight="900" font-size="92" letter-spacing="-4" fill="#ffe9b9">BRICK</text><text y="229" font-family="Arial,sans-serif" font-weight="900" font-size="92" letter-spacing="-4" fill="#ff9671">BREAKER</text><text y="267" font-family="Arial,sans-serif" font-size="25" fill="#bce8ef">Classic arcade action in C++.</text></g>
 </svg>
