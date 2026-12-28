@@ -1,20 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-<title id="title">Brick Breaker</title><desc id="desc">A glowing arcade ball bursts through a wall of dimensional bricks, with warm fragments and a paddle below.</desc>
-<defs>
-<radialGradient id="bg" cx=".4" cy=".51" r=".74"><stop stop-color="#351f44"/><stop offset="1" stop-color="#0d0c23"/></radialGradient>
-<radialGradient id="ball" cx=".32" cy=".25" r=".75"><stop stop-color="#fff"/><stop offset=".38" stop-color="#fff9bd"/><stop offset=".72" stop-color="#ffba58"/><stop offset="1" stop-color="#ff713e"/></radialGradient>
-<radialGradient id="light"><stop stop-color="#ffe399" stop-opacity=".65"/><stop offset="1" stop-color="#f9ab52" stop-opacity="0"/></radialGradient>
-<linearGradient id="brick" x2="0" y2="1"><stop stop-color="#ffb17c"/><stop offset=".18" stop-color="#fb8869"/><stop offset="1" stop-color="#c44e67"/></linearGradient>
-<linearGradient id="cyan" x2="0" y2="1"><stop stop-color="#d3fffe"/><stop offset=".25" stop-color="#70e8e9"/><stop offset="1" stop-color="#327d9c"/></linearGradient>
-</defs>
-<rect width="1200" height="320" rx="20" fill="url(#bg)"/>
-<g transform="translate(36 9) rotate(-13 250 130)">
-<g fill="#291936" stroke="#5f3455" stroke-width="2"><rect x="0" y="0" width="133" height="49" rx="5"/><rect x="143" y="0" width="133" height="49" rx="5"/><rect x="286" y="0" width="133" height="49" rx="5"/><rect x="39" y="61" width="133" height="49" rx="5"/><rect x="325" y="61" width="133" height="49" rx="5"/><rect x="0" y="122" width="133" height="49" rx="5"/><rect x="143" y="122" width="133" height="49" rx="5"/></g>
-<g fill="url(#brick)" stroke="#ffb18a" stroke-width="1.5"><rect x="0" y="-7" width="133" height="44" rx="5"/><rect x="143" y="-7" width="133" height="44" rx="5"/><rect x="286" y="-7" width="133" height="44" rx="5"/><rect x="39" y="54" width="133" height="44" rx="5"/><rect x="325" y="54" width="133" height="44" rx="5"/><rect x="0" y="115" width="133" height="44" rx="5"/><rect x="143" y="115" width="133" height="44" rx="5"/></g>
-<g stroke="#ffd1a2" stroke-width="2" opacity=".7"><path d="M8 2H125M151 2H268M294 2H411M47 63H164M333 63H450M8 124H125M151 124H268"/></g>
-<g transform="translate(245 77)"><circle r="100" fill="url(#light)"/><g fill="#ff966b" stroke="#ffcf98"><path d="M-53-40l36-15 14 22-35 17Z"/><path d="M-42 33l20-17 13 15-21 21Z"/><path d="M16-50l23 13-9 31-25-12Z"/><path d="M55-1l31 14-9 22-34-16Z"/><path d="M-13-75l16-20 13 12-13 19Z"/></g><g fill="#fce7bb"><path d="M-67 3l7-15 10 13-10 8ZM35 54l-12 5 0-12 10-5ZM58-43l11-7 3 10-9 6ZM-27 68l8-5 3 11-10 4Z"/></g><circle r="31" fill="url(#ball)"/><ellipse cx="-9" cy="-12" rx="10" ry="6" fill="#fff" opacity=".82"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img">
+<title>Brick Braker Game</title><desc>A ball rebounds from a paddle toward a broken row of bricks.</desc>
+<path fill="#170e2c" d="M0 0h1200v300H0z"/>
+<g font-family="monospace" font-weight="bold">
+<text x="47" y="129" font-size="74" fill="#ffdb56">Brick Braker</text>
+<text x="47" y="221" font-size="87" fill="#f9f6ff">Game</text>
 </g>
-<path d="M210 290Q376 275 360 158" stroke="#ffae6b" stroke-width="15" fill="none" opacity=".12" stroke-linecap="round"/><path d="M210 290Q376 275 360 158" stroke="#fff2ad" stroke-width="3" stroke-dasharray="6 10" fill="none"/>
-<rect x="145" y="278" width="142" height="21" rx="8" fill="#244d6c"/><rect x="145" y="267" width="142" height="19" rx="8" fill="url(#cyan)"/>
-<g transform="translate(612 0)"><text y="145" font-family="Arial,sans-serif" font-weight="900" font-size="92" letter-spacing="-4" fill="#ffe9b9">BRICK</text><text y="229" font-family="Arial,sans-serif" font-weight="900" font-size="92" letter-spacing="-4" fill="#ff9671">BREAKER</text><text y="267" font-family="Arial,sans-serif" font-size="25" fill="#bce8ef">Classic arcade action in C++.</text></g>
+<g stroke-width="29" stroke-dasharray="68 8">
+<path d="M648 47h448" stroke="#ff5b79"/>
+<path d="M648 84h448" stroke="#ffb63e"/>
+<path d="M648 121h144m160 0h144" stroke="#71dede"/>
+</g>
+<path fill="#fff" d="M735 253h171v16H735z"/>
+<path d="M703 156l117 86 121-101" fill="none" stroke="#ab91f5" stroke-width="5" stroke-dasharray="9 10"/>
+<circle cx="911" cy="166" r="14" fill="#fff"/>
+<path fill="#71dede" d="M829 124l12-9 9 13-12 9zM906 117h15v12h-15zM875 138h8v8h-8z"/>
 </svg>
